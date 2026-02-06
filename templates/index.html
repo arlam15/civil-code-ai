@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="sq">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Asistent Kodi Civil</title>
+
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Asistent Digjital mbi Kodi Civil</h1>
+    <p class="subtitle">
+      Shkruaj një pyetje dhe do të shfaqen nenet më relevante.
+    </p>
+
+    <div class="card">
+      <label for="q">Pyetja</label>
+      <textarea
+        id="q"
+        rows="3"
+        placeholder="p.sh. Me trego nenin 721"
+      ></textarea>
+
+      <div class="actions">
+        <button id="btn">Kërko</button>
+        <span id="status" class="status"></span>
+      </div>
+    </div>
+
+    <section id="results" class="results"></section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
